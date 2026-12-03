@@ -1,17 +1,10 @@
-
+html { color-scheme: light; }
 header, footer {
-    color: white;
-    background-color: #213643;
+  color: white;
+  background-color: darkslategray;
 }
-
-nav {
-    background-color: #728B96;
-}
-
+nav { background-color: lightslategray; }
 h1, h2, h3 {
-    font-family: "Trebuchet MS", "Lucida Grande", Tahoma, sans-serif;
-}
-
-body {
-    font-family: Georgia, Cambria, "Times New Roman", serif;
-}
+  font-family: "Trebuchet MS", "Lucida Grande", Tahoma, sans-serif; }
+body { background-color: white; color: black;
+  font-family: Georgia, Cambria, "Times New Roman", serif; }

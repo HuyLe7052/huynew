@@ -1,0 +1,26 @@
+html { color-scheme: light; }
+header, footer, nav, main, article, section, figure, figcaption,
+h1, h2, h3, ul, li, body, div, p {
+  margin: 0; padding: 0; border: 0;
+  font-size: 100%; vertical-align: baseline;
+}
+header, footer { color: white; background-color: darkslategray; }
+nav { background-color: lightslategray; }
+h1, h2, h3 {
+  font-family: "Trebuchet MS", "Lucida Grande", Tahoma, sans-serif; }
+body { background-color: white; color: black;
+  font-family: Georgia, Cambria, "Times New Roman", serif; }
+#reviews { border-bottom: solid 3pt darkslategray; color: darkorange; }
+.first { color: lightslategray; font-style: italic; }
+a:link { font-weight: bold; color: skyblue; }
+a:visited { color: mediumpurple; }
+a:hover { background-color: khaki; }
+nav ul li { list-style: none; display: inline; margin: 1em; }
+nav { padding: 0.25em; }
+header, footer { padding: 0.75em; }
+main { padding: 0.5em; }
+nav ul { padding: 0.25em 0; }
+figure { margin: 1em; padding: 1em;
+  border: 1px solid darkgray; background-color: whitesmoke; }
+figure img { max-width: 100%; height: auto; }
+h3 + p + p { margin: 2em; }

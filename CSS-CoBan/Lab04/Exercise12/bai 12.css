@@ -1,0 +1,14 @@
+html { color-scheme: light; }
+header, footer { color: white; background-color: darkslategray; }
+nav { background-color: lightslategray; }
+nav a { color: white; }
+h1, h2, h3 {
+  font-family: Lobster, Georgia, Cambria, "Times New Roman", serif;
+}
+h1 { font-size: 250%; }
+h2 { font-size: 150%; }
+h3 { font-size: 125%; }
+body { background-color: white; color: black;
+  font-family: Lato, Helvetica, Arial, sans-serif; }
+#reviews { border-bottom: solid 3pt darkslategray; color: darkorange; }
+.first { color: lightslategray; font-style: italic; }

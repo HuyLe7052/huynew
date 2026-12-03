@@ -1,0 +1,13 @@
+html { color-scheme: light; }
+header, footer {
+  color: white;
+  background-color: darkslategray;
+}
+nav { background-color: lightslategray; }
+h1, h2, h3 {
+  font-family: "Trebuchet MS", "Lucida Grande", Tahoma, sans-serif; }
+body { background-color: white; color: black;
+  font-family: Georgia, Cambria, "Times New Roman", serif; }
+#reviews { border-bottom: solid 3pt darkslategray; color: darkorange; }
+/* Select paragraphs that follow an h3 with the same parent. */
+h3 ~ p { color: brown; }
