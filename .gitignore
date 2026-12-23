@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+**/publish/
+**/publish.zip
+**/.vs/
+**/appsettings.json
+**/appsettings.Development.json
