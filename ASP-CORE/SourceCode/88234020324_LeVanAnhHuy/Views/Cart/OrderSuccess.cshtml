@@ -1,0 +1,10 @@
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<div class="text-center py-5">
+    <h1 class="text-success fw-bold mb-3">Đặt hàng thành công!</h1>
+    <p class="lead">Cảm ơn bạn đã mua sắm tại <strong>CyberGear Store</strong>.</p>
+    <p>Mã đơn hàng của bạn là: <span class="badge bg-dark fs-5">#@ViewBag.OrderId</span></p>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-primary mt-3">Quay về Trang chủ</a>
+</div>
