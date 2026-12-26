@@ -1,31 +1,309 @@
-html {
-  font-size: 14px;
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Press+Start+2P&display=swap');
+
+:root {
+  --bg-dark: #070714;
+  --bg-panel: #0e0e24;
+  --bg-input: #0a0a1a;
+  --neon-cyan: #00f0ff;
+  --neon-pink: #ff007f;
+  --neon-purple: #9d4edd;
+  --neon-green: #00ff9d;
+  --text-main: #eaf6ff;
+  --text-muted: #9aa5ce;
 }
 
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
+/* Nền tối + lưới Pixel Gaming */
+html, body {
+  min-height: 100vh;
+  background-color: var(--bg-dark) !important;
+  background-image:
+    linear-gradient(rgba(0, 240, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(157, 78, 221, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--text-main) !important;
+  font-family: 'Chakra Petch', 'Courier New', monospace !important;
 }
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+/* Ép toàn bộ nút, thẻ, khung nhập sang góc vuông Pixel */
+.btn, .card, .form-control, .form-select, .badge, .alert, .input-group-text, .rounded, .rounded-3 {
+  border-radius: 0 !important;
 }
 
-html {
+/* Thanh menu (Navbar) */
+header .navbar {
+  background-color: #0b0b1e !important;
+  border-bottom: 2px solid var(--neon-cyan) !important;
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.35) !important;
+}
+
+.navbar-brand {
+  font-family: 'Press Start 2P', 'Chakra Petch', monospace !important;
+  font-size: 0.9rem !important;
+  color: var(--neon-cyan) !important;
+  text-shadow: 2px 2px 0 var(--neon-pink), 0 0 10px rgba(0, 240, 255, 0.7);
+  letter-spacing: 1px;
+}
+
+.navbar .nav-link,
+.navbar .nav-link.text-dark,
+.navbar .btn-link.text-dark {
+  color: var(--text-main) !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.15s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .btn-link:hover {
+  color: var(--neon-cyan) !important;
+  text-shadow: 0 0 10px var(--neon-cyan);
+  transform: translateY(-1px);
+}
+
+.navbar-toggler {
+  border: 2px solid var(--neon-cyan) !important;
+  background-color: rgba(0, 240, 255, 0.15);
+}
+
+/* Banner CYBERGEAR STORE */
+main .bg-dark {
+  background: linear-gradient(135deg, #0d0d26 0%, #1a0b2e 55%, #091d2b 100%) !important;
+  border: 2px solid var(--neon-cyan) !important;
+  box-shadow: 6px 6px 0 var(--neon-pink), 0 0 25px rgba(0, 240, 255, 0.25) !important;
   position: relative;
-  min-height: 100%;
 }
 
-body {
-  margin-bottom: 60px;
+main .bg-dark h1,
+main .bg-dark .display-5,
+main .bg-dark .display-4 {
+  font-family: 'Press Start 2P', 'Chakra Petch', monospace !important;
+  color: var(--neon-cyan) !important;
+  text-shadow: 3px 3px 0 var(--neon-pink), 0 0 14px rgba(0, 240, 255, 0.75);
+  line-height: 1.5;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+main .bg-dark p {
+  color: #d8e6ff !important;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+/* Tiêu đề các trang con */
+h1, h2, h3, h4, h5 {
+  color: var(--neon-cyan);
+  font-weight: 700;
+}
+
+.text-dark {
+  color: var(--text-main) !important;
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Thẻ sản phẩm (Card & Gear-card) */
+.card, .gear-card {
+  background-color: var(--bg-panel) !important;
+  color: var(--text-main) !important;
+  border: 2px solid var(--neon-purple) !important;
+  box-shadow: 4px 4px 0 var(--neon-cyan) !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.card:hover, .gear-card:hover {
+  transform: translate(-3px, -3px);
+  border-color: var(--neon-cyan) !important;
+  box-shadow: 7px 7px 0 var(--neon-pink), 0 0 22px rgba(0, 240, 255, 0.4) !important;
+}
+
+.card-img-top {
+  background-color: #ffffff;
+  border-bottom: 2px solid var(--neon-cyan);
+  padding: 6px;
+}
+
+.card-title {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+/* Nhãn danh mục (Badge) */
+.badge,
+.badge.bg-secondary,
+.badge.bg-dark {
+  background-color: var(--neon-purple) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--neon-cyan);
+  box-shadow: 2px 2px 0 var(--neon-pink);
+  letter-spacing: 0.6px;
+}
+
+/* Giá tiền nổi bật Neon Pink */
+.text-danger {
+  color: var(--neon-pink) !important;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(255, 0, 127, 0.6);
+}
+
+.text-success {
+  color: var(--neon-green) !important;
+  text-shadow: 0 0 10px rgba(0, 255, 157, 0.55);
+}
+
+/* Hệ thống nút bấm Neon Pixel */
+.btn {
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-width: 2px !important;
+  transition: all 0.15s ease !important;
+}
+
+.btn-primary {
+  background-color: var(--neon-cyan) !important;
+  border-color: var(--neon-cyan) !important;
+  color: #070714 !important;
+  box-shadow: 3px 3px 0 var(--neon-pink);
+}
+
+.btn-primary:hover {
+  background-color: var(--neon-pink) !important;
+  border-color: var(--neon-pink) !important;
+  color: #ffffff !important;
+  box-shadow: 3px 3px 0 var(--neon-cyan), 0 0 15px rgba(255, 0, 127, 0.7);
+  transform: translate(-1px, -1px);
+}
+
+.btn-outline-primary {
+  background-color: var(--bg-panel) !important;
+  border-color: var(--neon-cyan) !important;
+  color: var(--neon-cyan) !important;
+  box-shadow: 2px 2px 0 var(--neon-purple);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--neon-cyan) !important;
+  color: #070714 !important;
+  box-shadow: 3px 3px 0 var(--neon-pink);
+}
+
+.btn-dark {
+  background-color: var(--neon-pink) !important;
+  border-color: var(--neon-pink) !important;
+  color: #ffffff !important;
+  box-shadow: 3px 3px 0 var(--neon-cyan);
+}
+
+.btn-dark:hover {
+  background-color: var(--neon-purple) !important;
+  border-color: var(--neon-cyan) !important;
+  box-shadow: 3px 3px 0 var(--neon-pink);
+}
+
+.btn-outline-secondary,
+.btn-outline-dark {
+  background-color: transparent !important;
+  border-color: var(--neon-purple) !important;
+  color: var(--text-main) !important;
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-dark:hover {
+  background-color: var(--neon-purple) !important;
+  border-color: var(--neon-cyan) !important;
+  color: #ffffff !important;
+  box-shadow: 3px 3px 0 var(--neon-cyan);
+}
+
+.btn-success {
+  background-color: var(--neon-green) !important;
+  border-color: var(--neon-green) !important;
+  color: #070714 !important;
+  box-shadow: 3px 3px 0 var(--neon-purple);
+}
+
+.btn-danger {
+  background-color: #ff2a6d !important;
+  border-color: #ff2a6d !important;
+  color: #ffffff !important;
+  box-shadow: 3px 3px 0 var(--neon-cyan);
+}
+
+/* Ô tìm kiếm & Form nhập liệu (Login, Register, CRUD, Checkout) */
+.form-control,
+.form-select {
+  background-color: var(--bg-input) !important;
+  color: #ffffff !important;
+  border: 2px solid var(--neon-purple) !important;
+}
+
+.form-control::placeholder {
+  color: var(--text-muted) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #11112b !important;
+  color: #ffffff !important;
+  border-color: var(--neon-cyan) !important;
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.55) !important;
+}
+
+label, .form-label {
+  color: var(--neon-cyan);
+  font-weight: 600;
+}
+
+/* Bảng dữ liệu (Giỏ hàng, Danh mục, Sản phẩm) */
+.table {
+  --bs-table-bg: #0e0e24;
+  --bs-table-color: #eaf6ff;
+  --bs-table-striped-bg: #141433;
+  --bs-table-hover-bg: #1c1b45;
+  --bs-table-border-color: rgba(157, 78, 221, 0.45);
+  border: 2px solid var(--neon-purple);
+}
+
+.table thead th {
+  background-color: #161638 !important;
+  color: var(--neon-cyan) !important;
+  border-bottom: 2px solid var(--neon-cyan) !important;
+  text-transform: uppercase;
+}
+
+a {
+  color: var(--neon-cyan);
+}
+
+a:hover {
+  color: var(--neon-pink);
+}
+
+/* Footer */
+footer.footer {
+  background-color: #0b0b1e !important;
+  border-top: 2px solid var(--neon-purple) !important;
+  color: var(--text-muted) !important;
+}
+/* Sửa nền trắng ở chân thẻ sản phẩm để nút Chi tiết hiện rõ */
+.card-footer,
+.card-footer.bg-white,
+.card-header,
+.card-header.bg-white {
+  background-color: var(--bg-panel) !important;
+  border-top: 1px solid rgba(157, 78, 221, 0.45) !important;
+}
+
+.card-footer .btn-outline-secondary,
+.card-footer .btn-outline-dark {
+  background-color: var(--bg-dark) !important;
+  border-color: var(--neon-purple) !important;
+  color: var(--neon-cyan) !important;
+}
+
+.card-footer .btn-outline-secondary:hover,
+.card-footer .btn-outline-dark:hover {
+  background-color: var(--neon-purple) !important;
+  border-color: var(--neon-cyan) !important;
+  color: #ffffff !important;
 }
